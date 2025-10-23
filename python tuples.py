@@ -64,5 +64,5 @@ print("Months with 120 mm rainfall:", months_with_120)
 highest = max(monthly_rainfall)
 lowest = min(monthly_rainfall)
 
-print("Highest rainfall:", highest)  # Output: 180
+print("Highest rainfall:", highest) 
 print("Lowest rainfall:", lowest) 
